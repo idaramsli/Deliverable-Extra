@@ -1,5 +1,7 @@
-* ec66560 - Ida Sofie Ramsli, 2 seconds ago : Add data script, requirements and PDF
-* d767a4c - Ida Sofie Ramsli, 8 minutes ago : generate
-* 4f27151 - Ida Sofie Ramsli, 13 minutes ago : Add generate_data.py (provided by lecturer)
-* 6134dcc - idaramsli, 19 minutes ago : Add AI declaration for assignment assistance
-* 0ca86b5 - Ida Sofie Ramsli, 21 minutes ago : finished
+* 37a20f6 - Ida Sofie Ramsli, 5 minutes ago : Add requirements
+* 5180e8e - Ida Sofie Ramsli, 9 minutes ago : Add git log
+* ec66560 - Ida Sofie Ramsli, 9 minutes ago : Add data script, requirements and PDF
+* d767a4c - Ida Sofie Ramsli, 17 minutes ago : generate
+* 4f27151 - Ida Sofie Ramsli, 23 minutes ago : Add generate_data.py (provided by lecturer)
+* 6134dcc - idaramsli, 29 minutes ago : Add AI declaration for assignment assistance
+* 0ca86b5 - Ida Sofie Ramsli, 31 minutes ago : finished
